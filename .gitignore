@@ -1,0 +1,26 @@
+# --- Build Artifacts ---
+# The directory where Cargo stores compiled binaries, dependencies, and build cache.
+/target/
+
+# --- IDEs and Editors ---
+# JetBrains / IntelliJ / CLion / PyCharm
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+# (Optional) If you want to share workspace settings, comment out the line above 
+# and explicitly ignore only the local cache:
+# .vscode/project-analysis.bin
+
+# macOS specific
+.DS_Store
+
+# --- Environment and Secrets ---
+# Ignore local environment variables
+.env
+.env.local
+
+# --- Testing and Documentation ---
+tarpaulin-report.html
+cargo-tarpaulin-report.json
